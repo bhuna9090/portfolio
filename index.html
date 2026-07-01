@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bhuvaneshwari — Technical Lead & Full Stack Engineer specializing in AI Platform Systems, Enterprise Architecture, and Cloud Solutions with 13+ years of experience.">
+  <meta name="keywords" content="Full Stack Developer, Technical Lead, AI Engineer, Azure, .NET, React, Software Engineer, Portfolio">
+  <meta name="author" content="Bhuvaneshwari">
+  <meta property="og:title" content="Bhuvaneshwari — Technical Lead & Full Stack AI Engineer">
+  <meta property="og:description" content="13+ years crafting enterprise platforms, AI systems, and cloud-native solutions.">
+  <meta property="og:type" content="website">
+  <title>Bhuvaneshwari — Technical Lead & Full Stack AI Engineer</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-logo">B.</div>
+  </div>
+
+  <!-- ============ TOAST NOTIFICATION ============ -->
+  <div class="toast toast-success" id="toast">Changes saved locally!</div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">B.</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Technical Lead · Full Stack Engineer · AI Architect</p>
+      <h1 class="hero-name editable" contenteditable="false" data-field="heroName">Bhuvaneshwari</h1>
+      <p class="hero-title">
+        I build <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS BAR ============ -->
+  <section class="stats-section" id="stats">
+    <div class="section-container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number" data-count="13">0</div>
+          <div class="stat-label editable" contenteditable="false" data-field="stat1Label">Years of Experience</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-number" data-count="6">0</div>
+          <div class="stat-label editable" contenteditable="false" data-field="stat2Label">Enterprise Platforms</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-number" data-count="25">0</div>
+          <div class="stat-label editable" contenteditable="false" data-field="stat3Label">Engineers Mentored</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-number" data-count="5">0</div>
+          <div class="stat-label editable" contenteditable="false" data-field="stat4Label">Companies Served</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="section" id="about">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">About</p>
+        <h2 class="section-title">Engineering Excellence.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo-container reveal">
+          <div class="photo-placeholder" id="photoPlaceholder" title="Click to upload your photo">
+            <span class="photo-upload-icon">📸</span>
+            <span class="photo-upload-text">Upload Your Photo</span>
+            <span class="photo-upload-hint">Click here or drag & drop</span>
+          </div>
+          <input type="file" id="photo-upload-input" accept="image/*">
+          <div class="photo-glow"></div>
+        </div>
+        <div class="about-content reveal reveal-delay-1">
+          <h3 class="editable" contenteditable="false" data-field="aboutTitle">Building the future,<br>one system at a time.</h3>
+          <p class="about-tagline editable" contenteditable="false" data-field="aboutTagline">Technical Lead (B3) at Wipro · Strategic Microsoft Corporation Engagement</p>
+          <p class="about-text editable" contenteditable="false" data-field="aboutText">With over 13 years of engineering experience across enterprise-scale platforms, I specialize in architecting AI-powered systems, cloud-native solutions, and high-performance applications. From building RAG architectures with Azure OpenAI to leading frontend teams on Microsoft's commercial marketplace — I bring a rare blend of deep technical expertise and engineering leadership.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">🧠</span>
+              <span class="highlight-text editable" contenteditable="false" data-field="highlight1">AI & GenAI Systems</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">☁️</span>
+              <span class="highlight-text editable" contenteditable="false" data-field="highlight2">Azure Cloud Expert</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">⚡</span>
+              <span class="highlight-text editable" contenteditable="false" data-field="highlight3">Full Stack Mastery</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🎯</span>
+              <span class="highlight-text editable" contenteditable="false" data-field="highlight4">Engineering Leadership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============ EXPERIENCE SECTION ============ -->
+  <section class="section" id="experience">
+    <div class="section-container section-narrow">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Experience</p>
+        <h2 class="section-title">A career of impact.</h2>
+        <p class="section-subtitle">From building my foundations at Cognizant to leading enterprise AI platforms at Wipro's strategic Microsoft engagement.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Wipro -->
+        <div class="timeline-item" data-year="2022">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">March 2022 – Present</div>
+          <h3 class="timeline-role editable" contenteditable="false" data-field="exp1Role">Technical Lead (B3)</h3>
+          <p class="timeline-company editable" contenteditable="false" data-field="exp1Company">Wipro — Strategic Microsoft Corporation Engagement</p>
+          <p class="timeline-location">Coimbatore, TN, India</p>
+          <div class="timeline-projects">
+            <div class="timeline-project">
+              <p class="timeline-project-name">Nexus Cognitive Platform (NCP)</p>
+              <p class="timeline-project-desc editable" contenteditable="false" data-field="exp1Project1">Engineered an enterprise AI platform for incident automation, RAG orchestration, and conversational workflows using Azure OpenAI (GPT-4o), Semantic Kernel, and Bot Framework. Integrated vector stores via Cosmos DB and built multi-agent systems using MCP.</p>
+            </div>
+            <div class="timeline-project">
+              <p class="timeline-project-name">Marketplace Custom Agency Fee Tool</p>
+              <p class="timeline-project-desc editable" contenteditable="false" data-field="exp1Project2">Led frontend architecture from scratch for Microsoft's commercial marketplace. Drove a sub-team of 3 engineers with React 18, TypeScript, Harmony Design System, and comprehensive Playwright testing.</p>
+            </div>
+            <div class="timeline-project">
+              <p class="timeline-project-name">Programmatic Export Platform</p>
+              <p class="timeline-project-desc editable" contenteditable="false" data-field="exp1Project3">Technical ownership of a large-scale distributed data export system using .NET microservices, Azure Service Fabric, Service Bus, and Cosmos DB. Resolved critical race conditions and hardened security.</p>
+            </div>
+            <div class="timeline-project">
+              <p class="timeline-project-name">Marketplace Insights Dashboards</p>
+              <p class="timeline-project-desc editable" contenteditable="false" data-field="exp1Project4">Enhanced publisher analytics within Microsoft Partner Center using React 18, TypeScript, GraphQL, and Apollo Client across multiple reporting modules.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opteamix -->
+        <div class="timeline-item" data-year="2021">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">February 2021 – February 2022</div>
+          <h3 class="timeline-role editable" contenteditable="false" data-field="exp2Role">Senior Software Engineer</h3>
+          <p class="timeline-company editable" contenteditable="false" data-field="exp2Company">Opteamix LLP</p>
+          <p class="timeline-location">Bangalore, India</p>
+          <ul class="timeline-description">
+            <li class="editable" contenteditable="false" data-field="exp2Desc1">Owned end-to-end full-stack development, translating intricate client specifications into functional technical stories</li>
+            <li class="editable" contenteditable="false" data-field="exp2Desc2">Mentored a 7-member team through a major application upgrade initiative, boosting baseline performance metrics</li>
+            <li class="editable" contenteditable="false" data-field="exp2Desc3">Resolved severe production defects and managed deployment flows via Azure DevOps pipelines</li>
+          </ul>
+        </div>
+
+        <!-- Impiger -->
+        <div class="timeline-item" data-year="2019">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">April 2019 – April 2020</div>
+          <h3 class="timeline-role editable" contenteditable="false" data-field="exp3Role">Senior Software Engineer</h3>
+          <p class="timeline-company editable" contenteditable="false" data-field="exp3Company">Impiger Technologies — Client: PricewaterhouseCoopers (PwC)</p>
+          <p class="timeline-location">Chennai, TN, India</p>
+          <ul class="timeline-description">
+            <li class="editable" contenteditable="false" data-field="exp3Desc1">Contributed to enterprise full-stack product development and automated scheduler tasks for internal accounting operations</li>
+            <li class="editable" contenteditable="false" data-field="exp3Desc2">Supervised a 4-member engineer pod and coordinated daily client technical synchronization</li>
+          </ul>
+        </div>
+
+        <!-- Evoluer -->
+        <div class="timeline-item" data-year="2016">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">August 2016 – March 2019</div>
+          <h3 class="timeline-role editable" contenteditable="false" data-field="exp4Role">Lead Developer</h3>
+          <p class="timeline-company editable" contenteditable="false" data-field="exp4Company">Evoluer</p>
+          <p class="timeline-location">Coimbatore, TN, India</p>
+          <ul class="timeline-description">
+            <li class="editable" contenteditable="false" data-field="exp4Desc1">Directed full-stack delivery across multiple enterprise client portfolios including Arabtech (Qatar), Robust Gears (Ontario), Anthem Healthcare, and Essilor</li>
+            <li class="editable" contenteditable="false" data-field="exp4Desc2">Formulated high-security backend APIs and dynamic reporting systems with advanced data visualization</li>
+          </ul>
+        </div>
+
+        <!-- Cognizant -->
+        <div class="timeline-item" data-year="2011">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">July 2011 – August 2014</div>
+          <h3 class="timeline-role editable" contenteditable="false" data-field="exp5Role">Full Stack Developer</h3>
+          <p class="timeline-company editable" contenteditable="false" data-field="exp5Company">Cognizant Technology Solutions</p>
+          <p class="timeline-location">Chennai, TN, India</p>
+          <ul class="timeline-description">
+            <li class="editable" contenteditable="false" data-field="exp5Desc1">Initiated engineering career in an enterprise-scale full-stack environment with rigorous training on Microsoft architectures</li>
+            <li class="editable" contenteditable="false" data-field="exp5Desc2">Authored data migration specs for Anthem Claims Recovery and achieved zero post-production defects</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============ SKILLS SECTION ============ -->
+  <section class="section" id="skills">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Expertise</p>
+        <h2 class="section-title">Skills that deliver.</h2>
+        <p class="section-subtitle">A full-spectrum engineering toolkit refined through 13+ years of building enterprise systems at scale.</p>
+      </div>
+
+      <div class="skills-showcase">
+        <div class="skill-category">
+          <div class="skill-category-icon">🧠</div>
+          <h3 class="skill-category-name">AI & Generative AI</h3>
+          <div class="skill-tags">
+            <span class="skill-tag expert">Azure OpenAI</span>
+            <span class="skill-tag expert">GPT-4o</span>
+            <span class="skill-tag advanced">Semantic Kernel</span>
+            <span class="skill-tag advanced">RAG Architecture</span>
+            <span class="skill-tag">Vector Search</span>
+            <span class="skill-tag">Embeddings</span>
+            <span class="skill-tag">MCP</span>
+            <span class="skill-tag">Multi-Agent Systems</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">AI Chatbots</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-icon">⚡</div>
+          <h3 class="skill-category-name">Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag expert">C#</span>
+            <span class="skill-tag expert">TypeScript</span>
+            <span class="skill-tag expert">JavaScript</span>
+            <span class="skill-tag advanced">Python</span>
+            <span class="skill-tag advanced">SQL</span>
+            <span class="skill-tag advanced">YAML</span>
+            <span class="skill-tag">PowerShell</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-icon">🎨</div>
+          <h3 class="skill-category-name">Frameworks & UI</h3>
+          <div class="skill-tags">
+            <span class="skill-tag expert">.NET</span>
+            <span class="skill-tag expert">ASP.NET Core</span>
+            <span class="skill-tag expert">React</span>
+            <span class="skill-tag advanced">React Query</span>
+            <span class="skill-tag">Apollo GraphQL</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">Bot Framework</span>
+            <span class="skill-tag">Harmony Design System</span>
+            <span class="skill-tag">Webpack</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-icon">☁️</div>
+          <h3 class="skill-category-name">Azure & Cloud</h3>
+          <div class="skill-tags">
+            <span class="skill-tag advanced">Service Fabric</span>
+            <span class="skill-tag">App Service</span>
+            <span class="skill-tag">Cosmos DB</span>
+            <span class="skill-tag">Azure SQL</span>
+            <span class="skill-tag">Blob Storage</span>
+            <span class="skill-tag">Service Bus</span>
+            <span class="skill-tag">Databricks</span>
+            <span class="skill-tag advanced">App Configuration</span>
+            <span class="skill-tag advanced">Application Insights</span>
+            <span class="skill-tag">Azure Front Door</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-icon">🔒</div>
+          <h3 class="skill-category-name">Security & Auth</h3>
+          <div class="skill-tags">
+            <span class="skill-tag advanced">Azure AD</span>
+            <span class="skill-tag advanced">Managed Identity</span>
+            <span class="skill-tag">RBAC</span>
+            <span class="skill-tag">MSAL</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-icon">🚀</div>
+          <h3 class="skill-category-name">DevOps & Architecture</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Azure DevOps</span>
+            <span class="skill-tag">OneBranch Pipelines</span>
+            <span class="skill-tag">EV2</span>
+            <span class="skill-tag">Bicep / ARM</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag advanced">Playwright</span>
+            <span class="skill-tag advanced">Jest</span>
+            <span class="skill-tag">Microservices</span>
+            <span class="skill-tag">Distributed Systems</span>
+            <span class="skill-tag advanced">Telemetry</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============ PROJECTS SECTION ============ -->
+  <section class="section" id="projects">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Featured Work</p>
+        <h2 class="section-title">Built to scale.</h2>
+        <p class="section-subtitle">Enterprise systems that power critical business operations for some of the world's largest organizations.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80" alt="AI Neural Network Visualization" loading="lazy">
+          </div>
+          <span class="project-badge badge-ai">AI Platform</span>
+          <h3 class="project-title editable" contenteditable="false" data-field="proj1Title">Nexus Cognitive Platform</h3>
+          <p class="project-subtitle editable" contenteditable="false" data-field="proj1Desc">Enterprise AI platform for incident automation, RAG orchestration, conversational workflows, and AI-assisted technical operations powered by GPT-4o and multi-agent MCP systems.</p>
+          <div class="project-tech">
+            <span>Azure OpenAI</span>
+            <span>Semantic Kernel</span>
+            <span>Bot Framework</span>
+            <span>Cosmos DB</span>
+            <span>FastAPI</span>
+            <span>MCP</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" alt="Analytics Dashboard" loading="lazy">
+          </div>
+          <span class="project-badge badge-frontend">Frontend Lead</span>
+          <h3 class="project-title editable" contenteditable="false" data-field="proj2Title">Marketplace Agency Fee Tool</h3>
+          <p class="project-subtitle editable" contenteditable="false" data-field="proj2Desc">Ground-up frontend architecture for Microsoft's commercial marketplace fee configuration tool with Azure AD integration, comprehensive testing, and enterprise design system.</p>
+          <div class="project-tech">
+            <span>React 18</span>
+            <span>TypeScript</span>
+            <span>Harmony DS</span>
+            <span>MSAL</span>
+            <span>Playwright</span>
+            <span>EV2</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80" alt="Cloud Infrastructure" loading="lazy">
+          </div>
+          <span class="project-badge badge-backend">Backend Lead</span>
+          <h3 class="project-title editable" contenteditable="false" data-field="proj3Title">Programmatic Export Platform</h3>
+          <p class="project-subtitle editable" contenteditable="false" data-field="proj3Desc">Large-scale distributed data export system with highly parallelized processing, background microservices, and hardened cloud infrastructure for mission-critical operations.</p>
+          <div class="project-tech">
+            <span>.NET</span>
+            <span>Service Fabric</span>
+            <span>Service Bus</span>
+            <span>Cosmos DB</span>
+            <span>Databricks</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" alt="Data Visualization Dashboard" loading="lazy">
+          </div>
+          <span class="project-badge badge-fullstack">Full Stack</span>
+          <h3 class="project-title editable" contenteditable="false" data-field="proj4Title">Marketplace Insights Dashboards</h3>
+          <p class="project-subtitle editable" contenteditable="false" data-field="proj4Desc">Publisher analytics infrastructure within Microsoft Partner Center — scalable real-time reporting across Orders, Usage, Customers, Revenue, and Ratings modules.</p>
+          <div class="project-tech">
+            <span>React 18</span>
+            <span>TypeScript</span>
+            <span>GraphQL</span>
+            <span>Apollo Client</span>
+            <span>Webpack</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============ EDUCATION SECTION ============ -->
+  <section class="section" id="education">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Education</p>
+        <h2 class="section-title">Where it all started.</h2>
+      </div>
+      <div class="education-card reveal">
+        <div class="education-icon">🎓</div>
+        <h3 class="education-degree editable" contenteditable="false" data-field="eduDegree">Master of Engineering (M.E.)</h3>
+        <p class="education-school editable" contenteditable="false" data-field="eduSchool">VLSI Design — Kongu Engineering College, Anna University</p>
+        <p class="education-year editable" contenteditable="false" data-field="eduYear">2009 – 2011 · Tamil Nadu, India</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section class="section contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Connect</p>
+        <h2 class="section-title">Let's build together.</h2>
+      </div>
+      <div class="contact-card reveal">
+        <h3 class="contact-cta-text editable" contenteditable="false" data-field="contactTitle">Ready to collaborate?</h3>
+        <p class="contact-subtitle editable" contenteditable="false" data-field="contactSubtitle">I'm always interested in hearing about new opportunities, challenging problems, and impactful projects. Let's connect.</p>
+        <div class="contact-links">
+          <a href="mailto:bhuna9090@gmail.com" class="contact-link editable" contenteditable="false" data-field="contactEmail">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            bhuna9090@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/bhuna9090" target="_blank" class="contact-link editable" contenteditable="false" data-field="contactLinkedin">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/bhuna9090" target="_blank" class="contact-link editable" contenteditable="false" data-field="contactGithub">
+            <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-text">© 2026 Bhuvaneshwari. Crafted with precision.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ EDIT MODE TOGGLE ============ -->
+  <button class="edit-mode-toggle" id="editModeToggle" title="Toggle Edit Mode">
+    <span class="edit-toggle-icon">✏️</span>
+    <span id="editModeLabel">Edit Mode</span>
+  </button>
+  <div class="save-bar" id="saveBar">
+    <button class="save-btn save-btn-secondary" id="resetBtn">Reset</button>
+    <button class="save-btn save-btn-primary" id="saveBtn">💾 Save Changes</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
